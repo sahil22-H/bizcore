@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BizCore ERP System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>BizCore <span>ERP</span></h2>
+    <p class="muted">BUSINESS MANAGEMENT</p>
+
+    <button class="nav active" data-page="Dashboard">▦ Dashboard</button>
+    <button class="nav" data-page="Inventory">📦 Inventory</button>
+    <button class="nav" data-page="Sales">💰 Sales</button>
+    <button class="nav" data-page="Purchases">🛒 Purchases</button>
+    <button class="nav" data-page="Customers">👥 Customers</button>
+    <button class="nav" data-page="Suppliers">🚚 Suppliers</button>
+    <button class="nav" data-page="Employees">🧑‍💼 Employees</button>
+    <button class="nav" data-page="Expenses">🧾 Expenses</button>
+    <button class="nav" data-page="Reports">📊 Reports</button>
+
+    <div class="side-bottom">Integrated Business<br>Management System</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <p class="muted">Welcome back! Here's your business overview.</p>
+      </div>
+      <div class="profile">👤 Administrator</div>
+    </header>
+
+    <section id="content"></section>
+    <div id="toast" class="toast"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
